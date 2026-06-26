@@ -70,7 +70,7 @@ Instead of always using the same retrieval pipeline, the agent classifies each q
 ### 1. Install Dependencies
 
 ```bash
-git clone https://github.com/your-username/vietnamese-legal-rag.git
+git clone https://github.com/CryptolWhile/Vietnamese-Legal-RAG.git
 cd vietnamese-legal-rag
 pip install -r requirements.txt
 ```
