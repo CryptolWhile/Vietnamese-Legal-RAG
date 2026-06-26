@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+logs/
+*.log
+data/
+!data/.gitkeep
+results/
+!results/.gitkeep
+.DS_Store

@@ -1,0 +1,22 @@
+pyyaml
+python-dotenv
+datasets
+huggingface-hub
+langchain-core
+tqdm
+
+beautifulsoup4
+lxml
+langchain-text-splitters
+
+chromadb
+langchain-chroma
+openai
+rank_bm25
+
+# New dependencies added for Agents and LLMs
+langchain-openai
+langchain-google-genai
+networkx
+deepagents
+langgraph
